@@ -1,7 +1,7 @@
 <h1> Experiência no JS Ladies </h1> 
 
 <div align="center"><img src="https://secure.meetupstatic.com/photos/event/8/9/b/4/600_462755252.jpeg"></div>
-
+<br>
 <p align="justify">
 No sábado, dia 02/06, tive a grande oportunidade ser uma das selecionadas para participar do evento JSLadies (JavaScript Ladies). O evento ocorreu no instituto INFNET em um laboratório bem estruturado, com, aproximadamente, trinta iMacs. 
 </p>
@@ -25,12 +25,12 @@ Com isso, posso concluir que, seria de extrema grandeza para nós, alunos, e par
 <h3> Algumas Fotos </h3>
 
 <div align="center">
-<p> Fui uma das primeiras a chegar no evento, uma foto depois que montei meu espaço. E tinham doces em cada computador para as participantes</p>
 <a href="https://ibb.co/jPOqCo"><img src="https://preview.ibb.co/cp81JT/fotomac.jpg" alt="fotomac" border="0"></a>
-<p> Foto tirada pela organização do evento da estrutura do Laboratório </p>
+<p> Fui uma das primeiras a chegar no evento, uma foto depois que montei meu espaço. E tinham doces em cada computador para as participantes</p>
 <a href="https://ibb.co/hNhiXo"><img src="https://preview.ibb.co/gp6ACo/lab.jpg" alt="lab" border="0"></a>
-<p> Foto do Palestrante Maujor </p>
+<p> Foto tirada pela organização do evento da estrutura do Laboratório </p>
 <a href="https://ibb.co/jfde58"><img src="https://preview.ibb.co/gyaRk8/maujor.jpg" alt="maujor" border="0"></a>
-
+<p> Foto do Palestrante Maujor </p>
+<br>
 <p> Estou esperado a organização liberar as fotos para colocar as fotos em que apareço, como a geral e com a camisa do StackOverflow que ganhei </p>
 </div>
