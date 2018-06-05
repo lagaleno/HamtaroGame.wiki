@@ -1,5 +1,6 @@
 <h1> Experiência no JS Ladies </h1> 
-
+<p> Escrito por: Larissa Galeno </p>
+<br> 
 <div align="center"><img src="https://secure.meetupstatic.com/photos/event/8/9/b/4/600_462755252.jpeg"></div>
 <br>
 <p align="justify">
